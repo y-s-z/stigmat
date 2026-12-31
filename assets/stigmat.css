@@ -990,7 +990,7 @@ body[data-page="catalog"], body[data-page="product"] { --header: 64px; }
 .full-copy .product-buy > span { position: relative; z-index: 1; color: #000; mix-blend-mode: normal; }
 @media (max-width: 700px) {
   .header-actions { gap: 10px; font-size: 9px; letter-spacing: .03em; }
-  .header .brand img { width: 100px; }
+  .header .brand img { width: 112px; }
 }
 @media (min-width: 1000px) {
   body[data-page="product"] .header { position: fixed; inset: 0 0 auto; }
