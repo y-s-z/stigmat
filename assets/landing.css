@@ -25,7 +25,6 @@
 .intro-toggle[hidden] { display: none; }
 
 .intro-collapsed .intro-toggle:not([hidden]) {
-  position: fixed;
   font-size: 20px;
 }
 
@@ -47,9 +46,7 @@
 }
 
 .intro-collapsed .hero-media {
-  position: fixed;
   height: var(--header);
-  z-index: 9;
 }
 
 .intro-collapsed .hero {

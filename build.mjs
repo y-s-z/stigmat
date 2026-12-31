@@ -16,7 +16,7 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({
 })[char]);
 
 function page({ title, description, type, base, content, url, image, structuredData }) {
-  const version = type === 'catalog' ? '?v=landscape' : '';
+  const version = type === 'catalog' ? '?v=landscape-scroll' : '';
   const home = base || "./";
   const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData }, null, 2).replaceAll('<', '\\u003c');
   return `<!doctype html>
