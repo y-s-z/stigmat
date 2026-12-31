@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://stigmat.eu/</loc>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-front.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-front.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/pony-hair-leather-bifold-wallet-closed.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://stigmat.eu/products/lowline-bag-semi-shiny/</loc>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-front.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-angle.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-zip.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-interior.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-slouch.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://stigmat.eu/products/lowline-bag-grained/</loc>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-front.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-angle.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-zip.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-interior.png</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/stigmat-bag-grained-slouch.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://stigmat.eu/products/pony-hair-leather-bifold-wallet/</loc>
+    <image:image><image:loc>https://stigmat.eu/assets/products/pony-hair-leather-bifold-wallet-closed.webp</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/pony-hair-leather-bifold-wallet-closeup.webp</image:loc></image:image>
+    <image:image><image:loc>https://stigmat.eu/assets/products/pony-hair-leather-bifold-wallet-open.webp</image:loc></image:image>
+  </url>
+</urlset>

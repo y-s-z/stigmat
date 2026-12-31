@@ -1,0 +1,95 @@
+[
+  {
+    "id": "lowline-bag-semi-shiny",
+    "name": "SEMI SHINY LEATHER LOWLINE MEDIUM BAG",
+    "seoTitle": "SEMI SHINY LEATHER LOWLINE MEDIUM BAG | Black Smooth Calfskin | STIGMAT",
+    "seoDescription": "STIGMAT shoulder bag in semi shiny black calf leather, with a recessed metal zip, a narrow shoulder strap and velvet lining. One size, €111.",
+    "price": 111,
+    "inStock": true,
+    "customOrderUrl": "https://www.instagram.com/stigmat.eu/",
+    "sizes": ["ONE SIZE"],
+    "description": "A WIDE, RECTANGULAR HANDCRAFTED SHOULDER BAG IN SMOOTH CALFSKIN WITH A SEMI SHINY FINISH. THE UPPER EDGE FOLDS INWARD, SETTING THE METAL ZIP BELOW THE RIM. A SLIM LEATHER STRAP ATTACHES TO TWO REMOVABLE SILVER-TONE RINGS, PARTIALLY CONCEALED AT EITHER END OF THE OPENING.\n\nTHE INTERIOR IS LINED IN VELVET AND FINISHED WITH A SINGLE POCKET.",
+    "specifications": [
+      "COLOR: BLACK",
+      "OUTER: SMOOTH CALFSKIN",
+      "LINING: POLYESTER VELVET",
+      "HARDWARE: METAL ZIP, TWO REMOVABLE SILVER-TONE RINGS"
+    ],
+    "measurements": [
+      {"WIDTH": "41CM", "HEIGHT": "28CM", "DEPTH": "9CM"},
+      {"STRAP LENGTH": "85CM"}
+    ],
+    "media": [
+      {"file": "products/stigmat-bag-front.png", "alt": "Front view of the semi shiny shoulder bag with shoulder strap"},
+      {"file": "products/stigmat-bag-angle.png", "alt": "Semi shiny shoulder bag viewed from the side at an angle"},
+      {"file": "products/stigmat-bag-zip.png", "alt": "Detail of the recessed metal zip"},
+      {"file": "products/stigmat-bag-interior.png", "alt": "Velvet lining and interior pocket"},
+      {"file": "products/stigmat-bag-slouch.png", "alt": "Black semi shiny LOWLINE bag hanging from its strap with a soft fold in the centre"}
+    ]
+  },
+  {
+    "id": "lowline-bag-grained",
+    "madeToOrder": true,
+    "name": "GRAIN LEATHER LOWLINE MEDIUM BAG",
+    "seoTitle": "GRAIN LEATHER LOWLINE MEDIUM BAG | Black Dollaro-Embossed Calfskin | STIGMAT",
+    "sizes": ["ONE SIZE"],
+    "customOrderUrl": "https://www.instagram.com/stigmat.eu/",
+    "description": "A WIDE, RECTANGULAR HANDCRAFTED SHOULDER BAG IN DOLLARO-EMBOSSED CALFSKIN WITH A PRONOUNCED PEBBLED GRAIN. THE UPPER EDGE FOLDS INWARD, SETTING THE METAL ZIP BELOW THE RIM. THE SLIM, TWO-LAYER LEATHER STRAP HAS CLEAN, TURNED-IN ENDS THAT ATTACH DIRECTLY TO TWO REMOVABLE SILVER-TONE RINGS.\n\nTHE INTERIOR IS LINED IN VELVET AND FINISHED WITH A SINGLE POCKET.",
+    "media": [
+      {
+        "file": "products/stigmat-bag-grained-front.png",
+        "alt": "Front view of the grained black shoulder bag"
+      },
+      {
+        "file": "products/stigmat-bag-grained-angle.png",
+        "alt": "Angled view of the grained black shoulder bag"
+      },
+      {
+        "file": "products/stigmat-bag-grained-zip.png",
+        "alt": "Close-up of the grained finish and recessed metal zip"
+      },
+      {
+        "file": "products/stigmat-bag-grained-interior.png",
+        "alt": "Interior pocket and zip opening"
+      },
+      {
+        "file": "products/stigmat-bag-grained-slouch.png",
+        "alt": "Black grained LOWLINE bag hanging from its strap with a soft fold in the centre"
+      }
+    ],
+    "price": 111,
+    "specifications": [
+      "COLOR: BLACK",
+      "OUTER: DOLLARO-EMBOSSED CALFSKIN, 1 MM",
+      "LINING: VELVET",
+      "HARDWARE: METAL ZIP, TWO REMOVABLE SILVER-TONE RINGS"
+    ],
+    "measurements": [
+      {"WIDTH": "41CM", "HEIGHT": "28CM", "DEPTH": "9CM"},
+      {"STRAP LENGTH": "80CM"}
+    ]
+  },
+  {
+    "id": "pony-hair-leather-bifold-wallet",
+    "price": 88,
+    "madeToOrder": true,
+    "name": "PONY HAIR LEATHER BIFOLD WALLET",
+    "seoDescription": "Handcrafted STIGMAT bifold wallet in black hair-on calfskin with six diagonal card slots, two side pockets, two banknote compartments and velvet details.",
+    "customOrderUrl": "https://www.instagram.com/stigmat.eu/",
+    "sizes": ["ONE SIZE"],
+    "description": "A HANDCRAFTED BIFOLD WALLET IN BLACK HAIR-ON CALFSKIN. THE INTERIOR FEATURES SIX DIAGONAL CARD SLOTS, TWO SIDE POCKETS AND TWO BANKNOTE COMPARTMENTS, WITH BLACK VELVET DETAILS.",
+    "specifications": [
+      "COLOR: BLACK",
+      "OUTER: HAIR-ON CALFSKIN (CAVALLINO)",
+      "LINING: POLYESTER VELVET"
+    ],
+    "measurements": [
+      {"WIDTH": "11CM", "HEIGHT": "9.2CM (CLOSED)"}
+    ],
+    "media": [
+      {"file": "products/pony-hair-leather-bifold-wallet-closed.webp", "alt": "Closed black hair-on calfskin bifold wallet"},
+      {"file": "products/pony-hair-leather-bifold-wallet-closeup.webp", "alt": "Close-up of the black hair-on calfskin and edge stitching"},
+      {"file": "products/pony-hair-leather-bifold-wallet-open.webp", "alt": "Open black bifold wallet showing six diagonal card slots"}
+    ]
+  }
+]
