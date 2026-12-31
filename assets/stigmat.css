@@ -957,16 +957,6 @@ body[data-page="catalog"], body[data-page="product"] { --header: 64px; }
 .full-gallery img { -webkit-user-drag: none; user-select: none; }
 /* Keep mobile photo size stable when browser chrome hides during scrolling. */
 @media (max-width: 999px) {
-  body[data-page="product"] .header {
-    position: sticky;
-    top: 0;
-    background: #fff;
-    color: var(--ink);
-    mix-blend-mode: normal;
-    pointer-events: auto;
-  }
-  body[data-page="product"] .header img { filter: none; }
-  body[data-page="product"] .header a:hover { color: var(--ink); }
   body[data-page="product"] main :focus-visible { scroll-margin-top: var(--header); }
   body[data-page="product"] .full-product { display: block; max-width: none; padding: 0 0 50px; }
   .full-product .full-gallery { width: 100%; height: calc(100svh - var(--header)); }
