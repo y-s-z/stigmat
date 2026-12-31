@@ -18,6 +18,7 @@ if (heroVideo) {
   const collapsed = () => root.classList.contains('intro-collapsed');
   const allowPlayback = !navigator.connection?.saveData && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const updateToggle = () => {
+    heroVideo.closest('.hero').inert = collapsed();
     toggle.textContent = collapsed() ? '+' : '›';
     toggle.setAttribute('aria-expanded', String(!collapsed()));
     toggle.setAttribute('aria-label', collapsed() ? 'Expand intro' : 'Collapse intro');
@@ -30,7 +31,7 @@ if (heroVideo) {
   heroVideo.addEventListener('playing', () => { poster.hidden = true; });
   heroVideo.addEventListener('error', () => { poster.hidden = false; });
   const startVideo = () => {
-    if (!allowPlayback || collapsed()) return;
+    if (!allowPlayback) return;
     const sources = heroVideo.dataset;
     const src = portrait.matches ? sources.portrait : small.matches ? sources.small : sources.src;
     if (heroVideo.getAttribute('src') !== src) {
@@ -50,8 +51,6 @@ if (heroVideo) {
     const hidden = root.classList.toggle('intro-collapsed');
     try { sessionStorage.setItem('stigmat.introCollapsed', hidden ? '1' : '0'); } catch {}
     updateToggle();
-    if (hidden) heroVideo.pause();
-    else startVideo();
   });
   // Start loading the movie only after the poster is ready or has failed.
   const initVideo = () => {

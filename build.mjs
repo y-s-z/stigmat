@@ -183,9 +183,11 @@ const hero = firstProduct ? `    <script>
     </script>
     <button class="intro-toggle icon" type="button" aria-controls="intro" aria-expanded="true" aria-label="Collapse intro" hidden>›</button>
     <a class="hero" id="intro" href="${productPath(firstProduct)}" aria-label="View ${escape(firstProduct.name)}">
-      <img class="hero-poster" src="assets/hero-poster.webp" width="1920" height="1080" alt="" fetchpriority="high">
-      <video data-src="assets/intro-wide.mp4" data-portrait="assets/intro-portrait.mp4" data-small="assets/intro-small.mp4"
+      <span class="hero-media">
+        <img class="hero-poster" src="assets/hero-poster.webp" width="1920" height="1080" alt="" fetchpriority="high">
+        <video data-src="assets/intro-wide.mp4" data-portrait="assets/intro-portrait.mp4" data-small="assets/intro-small.mp4"
              preload="none" muted loop playsinline disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
+      </span>
     </a>
 ` : '';
 
