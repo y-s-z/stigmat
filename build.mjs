@@ -16,6 +16,7 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({
 })[char]);
 
 function page({ title, description, type, base, content, url, image, structuredData }) {
+  const version = type === 'catalog' ? '?v=landscape' : '';
   const home = base || "./";
   const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData }, null, 2).replaceAll('<', '\\u003c');
   return `<!doctype html>
@@ -38,9 +39,9 @@ ${image ? `  <meta property="og:image" content="${escape(absoluteUrl(mediaUrl(im
   <meta name="twitter:card" content="summary_large_image">
 ` : ''}  <script type="application/ld+json">${jsonLd}</script>
   <link rel="icon" href="${base}assets/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="${base}assets/stigmat.css">
-  <link rel="stylesheet" href="${base}assets/landing.css">
-  <script src="${base}assets/landing.js" defer></script>
+  <link rel="stylesheet" href="${base}assets/stigmat.css${version}">
+  <link rel="stylesheet" href="${base}assets/landing.css${version}">
+  <script src="${base}assets/landing.js${version}" defer></script>
 </head>
 <body data-page="${type}">
   <a class="skip-link" href="#MainContent">Skip to content</a>
@@ -185,7 +186,7 @@ const hero = firstProduct ? `    <script>
     <a class="hero" id="intro" href="${productPath(firstProduct)}" aria-label="View ${escape(firstProduct.name)}">
       <span class="hero-media">
         <img class="hero-poster" src="assets/hero-poster.webp" width="1920" height="1080" alt="" fetchpriority="high">
-        <video data-src="assets/intro-wide.mp4" data-portrait="assets/intro-portrait.mp4" data-small="assets/intro-small.mp4"
+        <video data-src="assets/intro-wide.mp4" data-small="assets/intro-small.mp4"
              preload="none" muted loop playsinline disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
       </span>
     </a>

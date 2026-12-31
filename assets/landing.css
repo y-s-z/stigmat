@@ -39,6 +39,13 @@
   background: #141414;
 }
 
+/* Keep the entire landscape frame visible on smaller screens. */
+@media (max-width: 1024px), (orientation: portrait) {
+  .hero, .hero-media {
+    height: 56.25vw;
+  }
+}
+
 .intro-collapsed .hero-media {
   position: fixed;
   height: var(--header);

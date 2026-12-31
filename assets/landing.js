@@ -26,14 +26,13 @@ if (heroVideo) {
   updateToggle();
   toggle.hidden = false;
   const poster = $('.hero-poster');
-  const portrait = matchMedia('(max-aspect-ratio: 4/5)');
-  const small = matchMedia('(max-width: 1024px) and (max-height: 640px)');
+  const small = matchMedia('(max-width: 1024px)');
   heroVideo.addEventListener('playing', () => { poster.hidden = true; });
   heroVideo.addEventListener('error', () => { poster.hidden = false; });
   const startVideo = () => {
     if (!allowPlayback) return;
     const sources = heroVideo.dataset;
-    const src = portrait.matches ? sources.portrait : small.matches ? sources.small : sources.src;
+    const src = small.matches ? sources.small : sources.src;
     if (heroVideo.getAttribute('src') !== src) {
       const position = heroVideo.currentTime;
       poster.hidden = false;
@@ -55,7 +54,6 @@ if (heroVideo) {
   // Start loading the movie only after the poster is ready or has failed.
   const initVideo = () => {
     startVideo();
-    portrait.addEventListener('change', startVideo);
     small.addEventListener('change', startVideo);
   };
   poster.decode().then(initVideo, initVideo);
@@ -63,15 +61,26 @@ if (heroVideo) {
 if (grid) {
   const toggle = $('#back');
   const cards = $$('.card', grid);
+  const mobile = matchMedia('(max-width: 700px)');
+  const updateGridToggle = () => {
+    const alternate = grid.classList.contains('alternate');
+    const twoColumns = mobile.matches !== alternate;
+    toggle.textContent = alternate ? '‹' : '+';
+    toggle.setAttribute('aria-label', twoColumns ? 'Show 3 products per row' : 'Show 2 products per row');
+  };
+  mobile.addEventListener('change', () => {
+    grid.classList.remove('alternate');
+    updateGridToggle();
+  });
+  updateGridToggle();
   toggle.addEventListener('click', () => {
     const headerBottom = $('.header').getBoundingClientRect().bottom;
     const catalogVisible = cards.some(card => {
       const { top, bottom } = card.getBoundingClientRect();
       return top < window.innerHeight && bottom > headerBottom;
     });
-    const large = grid.classList.toggle('large');
-    toggle.textContent = large ? '‹' : '+';
-    toggle.setAttribute('aria-label', large ? 'Show 3 products per row' : 'Show 2 products per row');
+    grid.classList.toggle('alternate');
+    updateGridToggle();
     if (!catalogVisible) $('#catalog').scrollIntoView({ block: 'start' });
   });
 }
